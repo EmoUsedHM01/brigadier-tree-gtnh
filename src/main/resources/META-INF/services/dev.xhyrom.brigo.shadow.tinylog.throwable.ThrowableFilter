@@ -1,0 +1,4 @@
+dev.xhyrom.brigo.shadow.tinylog.throwable.DropCauseThrowableFilter
+dev.xhyrom.brigo.shadow.tinylog.throwable.KeepThrowableFilter
+dev.xhyrom.brigo.shadow.tinylog.throwable.StripThrowableFilter
+dev.xhyrom.brigo.shadow.tinylog.throwable.UnpackThrowableFilter

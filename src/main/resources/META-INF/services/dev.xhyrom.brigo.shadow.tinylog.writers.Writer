@@ -1,0 +1,8 @@
+dev.xhyrom.brigo.shadow.tinylog.writers.ConsoleWriter
+dev.xhyrom.brigo.shadow.tinylog.writers.FileWriter
+dev.xhyrom.brigo.shadow.tinylog.writers.JdbcWriter
+dev.xhyrom.brigo.shadow.tinylog.writers.LogcatWriter
+dev.xhyrom.brigo.shadow.tinylog.writers.RollingFileWriter
+dev.xhyrom.brigo.shadow.tinylog.writers.SharedFileWriter
+dev.xhyrom.brigo.shadow.tinylog.writers.JsonWriter
+dev.xhyrom.brigo.shadow.tinylog.writers.SyslogWriter

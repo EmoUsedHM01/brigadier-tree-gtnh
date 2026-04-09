@@ -1,0 +1,5 @@
+dev.xhyrom.brigo.shadow.tinylog.policies.DailyPolicy
+dev.xhyrom.brigo.shadow.tinylog.policies.DynamicPolicy
+dev.xhyrom.brigo.shadow.tinylog.policies.MonthlyPolicy
+dev.xhyrom.brigo.shadow.tinylog.policies.StartupPolicy
+dev.xhyrom.brigo.shadow.tinylog.policies.SizePolicy

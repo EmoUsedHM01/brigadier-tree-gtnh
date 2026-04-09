@@ -1,0 +1,15 @@
+[
+  {
+    "modid": "brigadiertreegtnh",
+    "name": "Brigadier Tree GTNH",
+    "description": "Brings modern Brigadier-style command suggestions and autocomplete to Minecraft 1.7.10.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "authorList": [
+      "xhyrom",
+      "Ported for GTNH"
+    ],
+    "credits": "xhyrom (original Brigo mod)",
+    "dependencies": []
+  }
+]

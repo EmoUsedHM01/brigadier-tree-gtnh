@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.7",
+  "package": "dev.xhyrom.brigo.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "refmap": "brigadiertreegtnh.refmap.json",
+  "mixins": [],
+  "client": [
+    "client.GuiChatMixin",
+    "client.GuiTextFieldMixin",
+    "client.NetHandlerPlayClientMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "mappings": {
+    "dev/xhyrom/brigo/mixin/client/GuiChatMixin": {
+      "Lnet/minecraft/client/gui/GuiChat;inputField:Lnet/minecraft/client/gui/GuiTextField;": "Lnet/minecraft/client/gui/GuiChat;field_146415_a:Lnet/minecraft/client/gui/GuiTextField;",
+      "Lnet/minecraft/client/gui/GuiChat;defaultInputFieldText:Ljava/lang/String;": "Lnet/minecraft/client/gui/GuiChat;field_146409_v:Ljava/lang/String;"
+    },
+    "dev/xhyrom/brigo/mixin/client/GuiTextFieldMixin": {
+      "Lnet/minecraft/client/gui/GuiTextField;text:Ljava/lang/String;": "Lnet/minecraft/client/gui/GuiTextField;field_146216_j:Ljava/lang/String;",
+      "Lnet/minecraft/client/gui/GuiTextField;fontRendererInstance:Lnet/minecraft/client/gui/FontRenderer;": "Lnet/minecraft/client/gui/GuiTextField;field_146211_a:Lnet/minecraft/client/gui/FontRenderer;",
+      "Lnet/minecraft/client/gui/GuiTextField;xPosition:I": "Lnet/minecraft/client/gui/GuiTextField;field_146209_f:I",
+      "Lnet/minecraft/client/gui/GuiTextField;yPosition:I": "Lnet/minecraft/client/gui/GuiTextField;field_146210_g:I",
+      "Lnet/minecraft/client/gui/GuiTextField;width:I": "Lnet/minecraft/client/gui/GuiTextField;field_146218_h:I",
+      "Lnet/minecraft/client/gui/GuiTextField;height:I": "Lnet/minecraft/client/gui/GuiTextField;field_146219_i:I",
+      "Lnet/minecraft/client/gui/GuiTextField;cursorPosition:I": "Lnet/minecraft/client/gui/GuiTextField;field_146224_r:I",
+      "Lnet/minecraft/client/gui/GuiTextField;lineScrollOffset:I": "Lnet/minecraft/client/gui/GuiTextField;field_146225_q:I",
+      "Lnet/minecraft/client/gui/GuiTextField;selectionEnd:I": "Lnet/minecraft/client/gui/GuiTextField;field_146223_s:I",
+      "Lnet/minecraft/client/gui/GuiTextField;isFocused:Z": "Lnet/minecraft/client/gui/GuiTextField;field_146213_o:Z",
+      "Lnet/minecraft/client/gui/GuiTextField;cursorCounter:I": "Lnet/minecraft/client/gui/GuiTextField;field_146214_l:I",
+      "Lnet/minecraft/client/gui/GuiTextField;isEnabled:Z": "Lnet/minecraft/client/gui/GuiTextField;field_146226_p:Z",
+      "Lnet/minecraft/client/gui/GuiTextField;enabledColor:I": "Lnet/minecraft/client/gui/GuiTextField;field_146222_t:I",
+      "Lnet/minecraft/client/gui/GuiTextField;disabledColor:I": "Lnet/minecraft/client/gui/GuiTextField;field_146221_u:I",
+      "Lnet/minecraft/client/gui/GuiTextField;enableBackgroundDrawing:Z": "Lnet/minecraft/client/gui/GuiTextField;field_146215_m:Z",
+      "getVisible": "Lnet/minecraft/client/gui/GuiTextField;func_146176_q()Z",
+      "getEnableBackgroundDrawing": "Lnet/minecraft/client/gui/GuiTextField;func_146181_i()Z",
+      "getMaxStringLength": "Lnet/minecraft/client/gui/GuiTextField;func_146208_g()I",
+      "drawCursorVertical": "Lnet/minecraft/client/gui/GuiTextField;func_146188_c(IIII)V"
+    },
+    "dev/xhyrom/brigo/mixin/client/NetHandlerPlayClientMixin": {
+      "Lnet/minecraft/client/network/NetHandlerPlayClient;gameController:Lnet/minecraft/client/Minecraft;": "Lnet/minecraft/client/network/NetHandlerPlayClient;field_147299_f:Lnet/minecraft/client/Minecraft;"
+    }
+  },
+  "data": {
+    "searge": {
+      "dev/xhyrom/brigo/mixin/client/GuiChatMixin": {
+        "Lnet/minecraft/client/gui/GuiChat;inputField:Lnet/minecraft/client/gui/GuiTextField;": "Lnet/minecraft/client/gui/GuiChat;field_146415_a:Lnet/minecraft/client/gui/GuiTextField;",
+        "Lnet/minecraft/client/gui/GuiChat;defaultInputFieldText:Ljava/lang/String;": "Lnet/minecraft/client/gui/GuiChat;field_146409_v:Ljava/lang/String;"
+      },
+      "dev/xhyrom/brigo/mixin/client/GuiTextFieldMixin": {
+        "Lnet/minecraft/client/gui/GuiTextField;text:Ljava/lang/String;": "Lnet/minecraft/client/gui/GuiTextField;field_146216_j:Ljava/lang/String;",
+        "Lnet/minecraft/client/gui/GuiTextField;fontRendererInstance:Lnet/minecraft/client/gui/FontRenderer;": "Lnet/minecraft/client/gui/GuiTextField;field_146211_a:Lnet/minecraft/client/gui/FontRenderer;",
+        "Lnet/minecraft/client/gui/GuiTextField;xPosition:I": "Lnet/minecraft/client/gui/GuiTextField;field_146209_f:I",
+        "Lnet/minecraft/client/gui/GuiTextField;yPosition:I": "Lnet/minecraft/client/gui/GuiTextField;field_146210_g:I",
+        "Lnet/minecraft/client/gui/GuiTextField;width:I": "Lnet/minecraft/client/gui/GuiTextField;field_146218_h:I",
+        "Lnet/minecraft/client/gui/GuiTextField;height:I": "Lnet/minecraft/client/gui/GuiTextField;field_146219_i:I",
+        "Lnet/minecraft/client/gui/GuiTextField;cursorPosition:I": "Lnet/minecraft/client/gui/GuiTextField;field_146224_r:I",
+        "Lnet/minecraft/client/gui/GuiTextField;lineScrollOffset:I": "Lnet/minecraft/client/gui/GuiTextField;field_146225_q:I",
+        "Lnet/minecraft/client/gui/GuiTextField;selectionEnd:I": "Lnet/minecraft/client/gui/GuiTextField;field_146223_s:I",
+        "Lnet/minecraft/client/gui/GuiTextField;isFocused:Z": "Lnet/minecraft/client/gui/GuiTextField;field_146213_o:Z",
+        "Lnet/minecraft/client/gui/GuiTextField;cursorCounter:I": "Lnet/minecraft/client/gui/GuiTextField;field_146214_l:I",
+        "Lnet/minecraft/client/gui/GuiTextField;isEnabled:Z": "Lnet/minecraft/client/gui/GuiTextField;field_146226_p:Z",
+        "Lnet/minecraft/client/gui/GuiTextField;enabledColor:I": "Lnet/minecraft/client/gui/GuiTextField;field_146222_t:I",
+        "Lnet/minecraft/client/gui/GuiTextField;disabledColor:I": "Lnet/minecraft/client/gui/GuiTextField;field_146221_u:I",
+        "Lnet/minecraft/client/gui/GuiTextField;enableBackgroundDrawing:Z": "Lnet/minecraft/client/gui/GuiTextField;field_146215_m:Z",
+        "getVisible": "Lnet/minecraft/client/gui/GuiTextField;func_146176_q()Z",
+        "getEnableBackgroundDrawing": "Lnet/minecraft/client/gui/GuiTextField;func_146181_i()Z",
+        "getMaxStringLength": "Lnet/minecraft/client/gui/GuiTextField;func_146208_g()I",
+        "drawCursorVertical": "Lnet/minecraft/client/gui/GuiTextField;func_146188_c(IIII)V"
+      },
+      "dev/xhyrom/brigo/mixin/client/NetHandlerPlayClientMixin": {
+        "Lnet/minecraft/client/network/NetHandlerPlayClient;gameController:Lnet/minecraft/client/Minecraft;": "Lnet/minecraft/client/network/NetHandlerPlayClient;field_147299_f:Lnet/minecraft/client/Minecraft;"
+      }
+    }
+  }
+}
