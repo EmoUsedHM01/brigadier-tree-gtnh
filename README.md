@@ -32,9 +32,8 @@ The `CommandSuggestions` class handles the dropdown UI, parsing the current inpu
 ### Compatibility Layer
 `CompatRegistry` loads `.commodore` command definition files from the JAR for known commands, providing richer argument suggestions. Currently supported:
 
-- **Minecraft vanilla** - `/gamemode`, `/difficulty`, `/defaultgamemode`, `/gamerule`, `/time`, `/weather`, `/whitelist`
-- **Baubles** - (when mod is present)
-- **Thaumcraft** - (when mod is present)
+- **Minecraft vanilla** - `/gamemode`, `/difficulty`, `/defaultgamemode`, `/gamerule`, `/time`, `/weather`, `/whitelist`, etc.
+- **Modded** - (when a mod with commands is present it will auto-parse the commands for it)
 
 Custom `.commodore` files can be added under `src/main/resources/assets/brigo/commands/<modid>/`.
 
