@@ -57,7 +57,7 @@ Developed and tested against the GTNH modpack (v2.8.4).
 Prerequisites: JDK 8+ (JDK 17+ recommended for the Gradle toolchain).
 
 ```bash
-git clone https://github.com/your-username/brigadier-tree-gtnh.git
+git clone https://github.com/EmoUsedHM01/brigadier-tree-gtnh.git
 cd brigadier-tree-gtnh
 ./gradlew build
 ```
