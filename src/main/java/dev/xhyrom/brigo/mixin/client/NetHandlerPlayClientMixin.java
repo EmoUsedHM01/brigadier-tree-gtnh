@@ -46,6 +46,7 @@ public class NetHandlerPlayClientMixin implements NetHandlerPlayClientExtras {
    @Inject(method = "func_147274_a", at = @At("TAIL"))
    private void handleTabComplete(S3APacketTabComplete packetIn, CallbackInfo ci) {
       String command = ClientSuggestionProvider.command;
+      if (command == null) return;
       String[] matches = packetIn.func_149630_c();
       int lastSpace = command.lastIndexOf(32);
       int replaceStart = lastSpace == -1 ? 0 : lastSpace + 1;
